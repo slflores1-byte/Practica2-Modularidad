@@ -1,0 +1,8 @@
+com\mycompany\sistemacalificaciones\IMostrar.class
+com\mycompany\sistemacalificaciones\AplicarPenalizacion.class
+com\mycompany\sistemacalificaciones\SistemaCalificaciones.class
+com\mycompany\sistemacalificaciones\IPenalizacion.class
+com\mycompany\sistemacalificaciones\CalcularPromedio.class
+com\mycompany\sistemacalificaciones\IPromedio.class
+com\mycompany\sistemacalificaciones\MostrarEstudiante.class
+com\mycompany\sistemacalificaciones\Estudiante.class

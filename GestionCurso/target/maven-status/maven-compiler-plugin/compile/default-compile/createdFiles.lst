@@ -1,0 +1,8 @@
+com\mycompany\gestioncurso\Estudiante.class
+com\mycompany\gestioncurso\ModificarNotas.class
+com\mycompany\gestioncurso\GestionCurso.class
+com\mycompany\gestioncurso\MostrarDatos.class
+com\mycompany\gestioncurso\IPromedio.class
+com\mycompany\gestioncurso\Mostrar.class
+com\mycompany\gestioncurso\INotas.class
+com\mycompany\gestioncurso\CalcularPromedio.class
